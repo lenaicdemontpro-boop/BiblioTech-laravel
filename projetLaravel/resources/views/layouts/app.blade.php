@@ -26,6 +26,11 @@
     </style>
 </head>
 <body class="bg-light">
+    <nav>
+        <a href="{{ route('nouveautes') }}">Nouveautés</a>
+        <a href="{{ route('tableau-de-bord') }}">Tableau de bord</a>
+        <a href="{{ route('mediatheque') }}">La médiathèque</a>
+    </nav>
 
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
         <div class="container">
