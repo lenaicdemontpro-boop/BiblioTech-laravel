@@ -13,7 +13,7 @@
 - [ ] `php artisan test --group=socle` : 8 tests verts
 
 ## 1️⃣ Routes, contrôleurs, vues
-- [ ] 🎓 Fiche [MVC et routage](cours/01-mvc-routage.md) + auto-évaluation
+- [X] 🎓 Fiche [MVC et routage](cours/01-mvc-routage.md) + auto-évaluation
 - [ ] 🟢 1.1 Lire le trajet d'une requête (questions du guide)
 - [ ] 🟢 1.2 Page Contact
 - [ ] 🟡 1.3 Liste des catégories
